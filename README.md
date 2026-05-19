@@ -34,7 +34,7 @@
 ### 1. Клонируй репозиторий
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/white-lotus-bot.git
+git clone https://github.com/LAZERDIMA700GG/white-lotus-bot.git
 cd white-lotus-bot
 ```
 
